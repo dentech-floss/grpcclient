@@ -12,7 +12,7 @@ Both modes add OpenTelemetry and retry `Aborted`, `Unavailable`, `Canceled` and 
 ## Install
 
 ```
-go get github.com/dentech-floss/grpcclient@v0.2.0
+go get github.com/dentech-floss/grpcclient@v0.2.1
 ```
 
 ## Usage
